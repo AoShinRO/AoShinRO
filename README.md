@@ -47,12 +47,14 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 ---  
   
 ### 🛠️ Tech Stack  
-  
+
 <table>  
 <tr>  
 <td align="center" valign="top" width="20%">  
   
-**Languages**<br/><br/>  
+#### Languages
+---
+
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)  
 ![C#](https://img.shields.io/badge/C%23-white?style=for-the-badge&logo=sharp&logoColor=white&color=339933)  
 ![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white)  
@@ -64,7 +66,9 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 </td>  
 <td align="center" valign="top" width="20%">  
   
-**Frontend & UI**<br/><br/>  
+#### Frontend & UI
+---
+
 ![WebGL](https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white)  
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)  
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)  
@@ -73,7 +77,9 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 </td>  
 <td align="center" valign="top" width="20%">  
   
-**Frameworks & Runtime**<br/><br/>  
+#### Frameworks & Runtime
+---
+
 ![.NET](https://img.shields.io/badge/.NET_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)  
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)  
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)  
@@ -82,7 +88,9 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 </td>  
 <td align="center" valign="top" width="20%">  
   
-**CI/CD, QA & Data**<br/><br/>  
+#### CI/CD, QA & Data
+---
+
 ![GitHub Actions](https://img.shields.io/badge/Actions-0078D6?style=for-the-badge&logo=githubactions&logoColor=white)  
 ![Playwright](https://img.shields.io/badge/Playwright-45ba4b?style=for-the-badge&logo=testinglibrary&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-646CFF?style=for-the-badge&logo=vitest&logoColor=white)
@@ -92,7 +100,9 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 </td>  
 <td align="center" valign="top" width="20%">  
   
-**Platforms & AI**<br/><br/>  
+#### Platforms & AI
+---
+
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=git-for-windows&logoColor=white)  
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)  
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)  
@@ -102,8 +112,6 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 </td>  
 </tr>  
 </table>
-
----  
   
 ### 🔥 Featured Projects  
   
@@ -118,7 +126,6 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 | [**RO-Ragexe**](https://github.com/AoShinRO/RO-Ragexe) | Automated extraction and archival tool for processing legacy client setup packages and publishing versioned binaries. | `Python` `CI` |  
 | [**roBrowserLegacy**](https://github.com/MrAntares/roBrowserLegacy/pulls?q=is%3Apr+author%3AAoShinRO) | Web-based Ragnarok client (WebGL).<br/>• **Agent Orchestration (`L1/L2/L0`):** Guided autonomous agents across **94 merged PRs** (`#1248–#1375`), migrating **99 jQuery UIs** to Shadow DOM, removing jQuery, and unifying **13 component families** into shared factories.<br/>• **Core Modernization:** Led RequireJS/AMD → ES6 migration (`PR #979`, ~91k lines), NW.js → Electron port with unlocked FPS (`#1077`, `#1109`), Vitest suite (`#1045`, `#1051`), WebAssembly (`#1509`, `#1510`, `#1512`, `#1522`, `#1553`) and idle memory pipeline (`MemoryManager` via `requestIdleCallback`) preventing OOM on 4GB RAM. | `JavaScript` `WebGL` `Vite` `Node.js` `Vitest` `Electron` |  
 
----  
   
 ### 📊 GitHub Stats  
 
