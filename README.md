@@ -58,6 +58,7 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 ![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white)  
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  
 ![TypeScript](https://img.shields.io/badge/Typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)  
+![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=WebAssembly&logoColor=white)
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)  
   
 </td>  
@@ -115,7 +116,7 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 | [**RO-iteminfo-llm-translator**](https://github.com/AoShinRO/ro-iteminfo-llm-translator) | Desktop utility that translates iteminfo files from client .lub format from en to pt-br using local LLM, supporting hardware acceleration using Vulkan/CUDA for non AVX CPU's. | `Python` `CI` `GGUF` `Vulkan/CUDA` | 
 | [**RO-Setup-Finder**](https://github.com/AoShinRO/RO-Setup-Finder) | Automated crawler and validation pipeline for discovering and indexing legacy client distribution links. | `Python` `CI` |  
 | [**RO-Ragexe**](https://github.com/AoShinRO/RO-Ragexe) | Automated extraction and archival tool for processing legacy client setup packages and publishing versioned binaries. | `Python` `CI` |  
-| [**roBrowserLegacy**](https://github.com/MrAntares/roBrowserLegacy/pulls?q=is%3Apr+author%3AAoShinRO) | Web-based Ragnarok client (WebGL).<br/>• **Agent Orchestration (`L1/L2/L0`):** Guided autonomous agents across **94 merged PRs** (`#1248–#1375`), migrating **99 jQuery UIs** to Shadow DOM, removing jQuery, and unifying **13 component families** into shared factories.<br/>• **Core Modernization:** Led RequireJS/AMD → ES6 migration (`PR #979`, ~91k lines), NW.js → Electron port with unlocked FPS (`#1077`, `#1109`), Vitest suite (`#1045`, `#1051`), and idle memory pipeline (`MemoryManager` via `requestIdleCallback`) preventing OOM on 4GB RAM. | `JavaScript` `WebGL` `Vite` `Node.js` `Vitest` `Electron` |  
+| [**roBrowserLegacy**](https://github.com/MrAntares/roBrowserLegacy/pulls?q=is%3Apr+author%3AAoShinRO) | Web-based Ragnarok client (WebGL).<br/>• **Agent Orchestration (`L1/L2/L0`):** Guided autonomous agents across **94 merged PRs** (`#1248–#1375`), migrating **99 jQuery UIs** to Shadow DOM, removing jQuery, and unifying **13 component families** into shared factories.<br/>• **Core Modernization:** Led RequireJS/AMD → ES6 migration (`PR #979`, ~91k lines), NW.js → Electron port with unlocked FPS (`#1077`, `#1109`), Vitest suite (`#1045`, `#1051`), WebAssembly (`#1509`, `#1510`, `#1512`, `#1522`, `#1553`) and idle memory pipeline (`MemoryManager` via `requestIdleCallback`) preventing OOM on 4GB RAM. | `JavaScript` `WebGL` `Vite` `Node.js` `Vitest` `Electron` |  
 
 ---  
   
