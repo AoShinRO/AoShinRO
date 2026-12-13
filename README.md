@@ -52,7 +52,7 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 <tr>  
 <td align="center" valign="top" width="20%">  
   
-#### Languages
+##### Languages
 ---
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)  
@@ -66,7 +66,7 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 </td>  
 <td align="center" valign="top" width="20%">  
   
-#### Frontend & UI
+##### Frontend & UI
 ---
 
 ![WebGL](https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white)  
@@ -88,7 +88,7 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 </td>  
 <td align="center" valign="top" width="20%">  
   
-#### CI/CD, QA & Data
+##### CI/CD, QA & Data
 ---
 
 ![GitHub Actions](https://img.shields.io/badge/Actions-0078D6?style=for-the-badge&logo=githubactions&logoColor=white)  
@@ -100,7 +100,7 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 </td>  
 <td align="center" valign="top" width="20%">  
   
-#### Platforms & AI
+##### Platforms & AI
 ---
 
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=git-for-windows&logoColor=white)  
