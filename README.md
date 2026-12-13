@@ -77,7 +77,7 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 </td>  
 <td align="center" valign="top" width="20%">  
   
-#### Frameworks & Runtime
+##### Frameworks & Runtime
 ---
 
 ![.NET](https://img.shields.io/badge/.NET_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)  
