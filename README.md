@@ -82,8 +82,8 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 <td align="center" valign="top" width="20%">  
   
 **CI/CD, QA & Data**<br/><br/>  
-![GitHub Actions](https://img.shields.io/badge/Actions-0078D6?style=for-the-badge&logo=github&logoColor=white)  
-![Playwright](https://img.shields.io/badge/Playwright-45ba4b?style=for-the-badge&logo=Plausible-Analytics&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/Actions-0078D6?style=for-the-badge&logo=githubactions&logoColor=white)  
+![Playwright](https://img.shields.io/badge/Playwright-45ba4b?style=for-the-badge&logo=testinglibrary&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-646CFF?style=for-the-badge&logo=vitest&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)  
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)  
@@ -108,14 +108,14 @@ I'm currently available for full-time, contract, temporary, or freelance work.
   
 | Project | Description | Stack |  
 |:--------|:------------|:------|  
-| [**gastos-test-suite**](https://github.com/AoShinRO/gastos-test-suite) | Automated test suite for a financial control system built with .NET and React/TypeScript, focused on validating business rules, identifying defects, and ensuring expected behavior. | `.NET 9` `xUnit` `Playwright` `CodeQL` `matrix multi-OS on GitHub Actions` |  
+| [**gastos-test-suite**](https://github.com/AoShinRO/gastos-test-suite) | Automated test suite for a financial control system built with .NET and React/TypeScript, focused on validating business rules, identifying defects, and ensuring expected behavior. | `.NET 9` `xUnit` `Playwright` `CodeQL` `GitHub Actions` |  
 | [**ROServMonitor**](https://github.com/AoShinRO/ROServMonitor) | Desktop monitoring and management tool, focused on observability and operational control. | `C#` `WPF` `.NET` |  
 | [**KafraPacketSeeker**](https://github.com/AoShinRO/KafraPacketSeeker) | Winsock packet interception and protocol analysis tool for debugging client/server communication. | `C++17` `Win32` |  
 | [**RO-DB-Translator**](https://github.com/AoShinRO/RO-DB-Translator) | Desktop utility that translates database files from server YML format into different languages using third-party API. | `C#` `WPF` `.NET` | 
 | [**RO-iteminfo-llm-translator**](https://github.com/AoShinRO/ro-iteminfo-llm-translator) | Desktop utility that translates iteminfo files from client .lub format from en to pt-br using local LLM, supporting hardware acceleration using Vulkan/CUDA for non AVX CPU's. | `Python` `CI` `GGUF` `Vulkan/CUDA` | 
 | [**RO-Setup-Finder**](https://github.com/AoShinRO/RO-Setup-Finder) | Automated crawler and validation pipeline for discovering and indexing legacy client distribution links. | `Python` `CI` |  
 | [**RO-Ragexe**](https://github.com/AoShinRO/RO-Ragexe) | Automated extraction and archival tool for processing legacy client setup packages and publishing versioned binaries. | `Python` `CI` |  
-| [**roBrowserLegacy**](https://github.com/AoShinRO/roBrowserLegacy) | Web-based Ragnarok client (WebGL).<br/>• **Agent Orchestration (`L1/L2/L0`):** Guided autonomous agents across **94 merged PRs** (`#1248–#1375`), migrating **99 jQuery UIs** to Shadow DOM, removing jQuery, and unifying **13 component families** into shared factories.<br/>• **Core Modernization:** Led RequireJS/AMD → ES6 migration (`PR #979`, ~91k lines), NW.js → Electron port with unlocked FPS (`#1077`, `#1109`), Vitest suite (`#1045`, `#1051`), and idle memory pipeline (`MemoryManager` via `requestIdleCallback`) preventing OOM on 4GB RAM. | `JavaScript` `WebGL` `Vite` `Node.js` `Vitest` `Electron` |  
+| [**roBrowserLegacy**](https://github.com/MrAntares/roBrowserLegacy/pulls?q=is%3Apr+author%3AAoShinRO) | Web-based Ragnarok client (WebGL).<br/>• **Agent Orchestration (`L1/L2/L0`):** Guided autonomous agents across **94 merged PRs** (`#1248–#1375`), migrating **99 jQuery UIs** to Shadow DOM, removing jQuery, and unifying **13 component families** into shared factories.<br/>• **Core Modernization:** Led RequireJS/AMD → ES6 migration (`PR #979`, ~91k lines), NW.js → Electron port with unlocked FPS (`#1077`, `#1109`), Vitest suite (`#1045`, `#1051`), and idle memory pipeline (`MemoryManager` via `requestIdleCallback`) preventing OOM on 4GB RAM. | `JavaScript` `WebGL` `Vite` `Node.js` `Vitest` `Electron` |  
 
 ---  
   
