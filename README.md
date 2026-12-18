@@ -55,10 +55,10 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 
 ![C#](https://img.shields.io/badge/C%23-white?style=for-the-badge&logo=sharp&logoColor=white&color=447C15)  
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)  
-![TypeScript](https://img.shields.io/badge/Typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)  
+![TypeScript](https://img.shields.io/badge/Typescript-646CFF?style=for-the-badge&logo=typescript&logoColor=white)  
+![WebAssembly](https://img.shields.io/badge/WebAssembly-512BD4?style=for-the-badge&logo=WebAssembly&logoColor=white)  
 ![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white)  
-![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=WebAssembly&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)  
+![Lua](https://img.shields.io/badge/Lua-A41E22?style=for-the-badge&logo=lua&logoColor=white)  
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  
   
 </td>  
@@ -69,10 +69,10 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 
 ![UI/UX Design](https://img.shields.io/badge/UX/UI-447C15?style=for-the-badge&logo=Headless-UI&logoColor=white)  
 ![ShadowDOM](https://img.shields.io/badge/ShadowDOM-00599C?style=for-the-badge&logo=Blueprint&logoColor=white)  
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)  
+![CSS3](https://img.shields.io/badge/CSS3-646CFF?style=for-the-badge&logo=css&logoColor=white)  
 ![WPF](https://img.shields.io/badge/WPF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)  
-![WebGL](https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white)  
+![HTML5](https://img.shields.io/badge/HTML5-306998?style=for-the-badge&logo=html5&logoColor=white)  
+![WebGL](https://img.shields.io/badge/WebGL-A41E22?style=for-the-badge&logo=webgl&logoColor=white)  
   
 </td>  
 <td align="center" valign="top" width="20%">  
@@ -94,8 +94,8 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 ![Playwright](https://img.shields.io/badge/Playwright-447C15?style=for-the-badge&logo=testinglibrary&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/Actions-00599C?style=for-the-badge&logo=githubactions&logoColor=white)  
 ![Vitest](https://img.shields.io/badge/Vitest-646CFF?style=for-the-badge&logo=vitest&logoColor=white)  
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)  
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)  
+![MySQL](https://img.shields.io/badge/MySQL-512BD4?style=for-the-badge&logo=mysql&logoColor=white)  
+![MariaDB](https://img.shields.io/badge/MariaDB-306998?style=for-the-badge&logo=mariadb&logoColor=white)  
   
 </td>  
 <td align="center" valign="top" width="20%">  
@@ -105,8 +105,9 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 
 ![WebSocket](https://img.shields.io/badge/WebSocket-447C15?style=for-the-badge&logo=socketdotio&logoColor=white)  
 ![Windows](https://img.shields.io/badge/Windows-00599C?style=for-the-badge&logo=git-for-windows&logoColor=white)  
-![Linux](https://img.shields.io/badge/Linux-77216F?style=for-the-badge&logo=linux&logoColor=white)  
-![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)  
+![Linux](https://img.shields.io/badge/Linux-646CFF?style=for-the-badge&logo=linux&logoColor=white)  
+![Mac](https://img.shields.io/badge/Mac-5A0FC8?style=for-the-badge&logo=macOS&logoColor=white)  
+![PWA](https://img.shields.io/badge/PWA-306998?style=for-the-badge&logo=pwa&logoColor=white)  
 ![Vulkan](https://img.shields.io/badge/Vulkan-A41E22?style=for-the-badge&logo=vulkan&logoColor=white)  
   
 </td>  
