@@ -12,7 +12,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Available-Full--Time%20%7C%20Contract%20%7C%20Freelance-2ea44f?style=for-the-badge&logo=Verizon&logoColor=green" />
-  <img src="https://img.shields.io/badge/Open%20to-Remote%20Work-5865F2?style=for-the-badge&logo=OSF&logoColor=blue" />
+  <img src="https://img.shields.io/badge/Open%20to-Remote%20Work-5865F2?style=for-the-badge&logo=United-Airlines&logoColor=blue" />
 </p>
 
 ### 📫 Contact
@@ -30,7 +30,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-roger--mignoni-0A66C2?style=for-the-badge&logo=INSPIRE&logoColor=white"/>
   </a>
   <a href="https://wa.me/5528992781096">
-    <img src="https://img.shields.io/badge/WhatsApp-%2B55%2028%2099278--1096-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+    <img src="https://img.shields.io/badge/WhatsApp-%2B55%2028%2099278--1096-2ea44f?style=for-the-badge&logo=whatsapp&logoColor=white" />
   </a>
 </p>
 
@@ -53,13 +53,13 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 ##### Languages
 ---
 
+![C#](https://img.shields.io/badge/C%23-white?style=for-the-badge&logo=sharp&logoColor=white&color=447C15)  
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)  
-![C#](https://img.shields.io/badge/C%23-white?style=for-the-badge&logo=sharp&logoColor=white&color=339933)  
-![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white)  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  
 ![TypeScript](https://img.shields.io/badge/Typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)  
+![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white)  
 ![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=WebAssembly&logoColor=white)
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)  
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  
   
 </td>  
 <td align="center" valign="top" width="20%">  
@@ -67,10 +67,12 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 ##### Frontend & UI
 ---
 
-![WebGL](https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white)  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)  
+![UI/UX Design](https://img.shields.io/badge/UX/UI-447C15?style=for-the-badge&logo=Headless-UI&logoColor=white)  
+![ShadowDOM](https://img.shields.io/badge/ShadowDOM-00599C?style=for-the-badge&logo=Blueprint&logoColor=white)  
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)  
 ![WPF](https://img.shields.io/badge/WPF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)  
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)  
+![WebGL](https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white)  
   
 </td>  
 <td align="center" valign="top" width="20%">  
@@ -78,10 +80,10 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 ##### Frameworks & Runtime
 ---
 
-![.NET](https://img.shields.io/badge/.NET_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)  
-![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)  
+![Node.js](https://img.shields.io/badge/Node.js-447C15?style=for-the-badge&logo=nodedotjs&logoColor=white)  
+![Electron](https://img.shields.io/badge/Electron-00599C?style=for-the-badge&logo=electron-builder&logoColor=white)  
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)  
+![.NET](https://img.shields.io/badge/.NET_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)  
   
 </td>  
 <td align="center" valign="top" width="20%">  
@@ -89,9 +91,9 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 ##### CI/CD, QA & Data
 ---
 
-![GitHub Actions](https://img.shields.io/badge/Actions-0078D6?style=for-the-badge&logo=githubactions&logoColor=white)  
-![Playwright](https://img.shields.io/badge/Playwright-45ba4b?style=for-the-badge&logo=testinglibrary&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-646CFF?style=for-the-badge&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-447C15?style=for-the-badge&logo=testinglibrary&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/Actions-00599C?style=for-the-badge&logo=githubactions&logoColor=white)  
+![Vitest](https://img.shields.io/badge/Vitest-646CFF?style=for-the-badge&logo=vitest&logoColor=white)  
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)  
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)  
   
@@ -101,10 +103,10 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 ##### Platforms & AI
 ---
 
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=git-for-windows&logoColor=white)  
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)  
+![WebSocket](https://img.shields.io/badge/WebSocket-447C15?style=for-the-badge&logo=socketdotio&logoColor=white)  
+![Windows](https://img.shields.io/badge/Windows-00599C?style=for-the-badge&logo=git-for-windows&logoColor=white)  
+![Linux](https://img.shields.io/badge/Linux-77216F?style=for-the-badge&logo=linux&logoColor=white)  
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)  
-![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=for-the-badge&logo=socketdotio&logoColor=white)  
 ![Vulkan](https://img.shields.io/badge/Vulkan-A41E22?style=for-the-badge&logo=vulkan&logoColor=white)  
   
 </td>  
