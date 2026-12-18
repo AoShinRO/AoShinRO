@@ -2,7 +2,7 @@
   
 # ⚔️ Roger Marin (AoShinHo)
   
-**AI Agent Workflow & Context Engineer • Software Engineer • Legacy Modernization • QA & CI/CD Automation**  
+**AI Agent Workflow & Context Engineer • Software Engineer • Legacy Modernization • QA & CI/CD Automation • UI/UX & Frontend Engineering**  
 
 > “AoShinHo” is a long-standing online alias used across open-source and development communities.
 
@@ -41,8 +41,6 @@ I'm currently available for full-time, contract, temporary, or freelance work.
 🇺🇸 Portuguese / English  
 
 ⚡ Usually replies within a few hours 
-
-💸 Donate - PIX: 4bab1581-62bd-4ef9-9ca2-226a08f1fed8
 
 ---  
   
