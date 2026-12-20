@@ -26,7 +26,7 @@
   </a>
 </p>
 <p align="center">
-  <a href="https://www.linkedin.com/in/roger-mignoni-a884621a5/">
+  <a href="https://www.linkedin.com/in/roger-marin-mignoni/">
     <img src="https://img.shields.io/badge/LinkedIn-roger--mignoni-0A66C2?style=for-the-badge&logo=INSPIRE&logoColor=white"/>
   </a>
   <a href="https://wa.me/5528992781096">
